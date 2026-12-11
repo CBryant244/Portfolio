@@ -265,6 +265,8 @@ strong { color: var(--ink); }
 /* Project index, profile and contact */
 
 #work, #methodology, .footer, .case-hero { background: var(--navy); }
+#work { padding-block-start: clamp(2.25rem, 4vw, 4rem); }
+#work .band-head { margin-block-end: clamp(1.25rem, 2.5vw, 2.25rem); }
 .filters {
     display: flex;
     align-items: baseline;
@@ -311,14 +313,15 @@ strong { color: var(--ink); }
     font-size: .8rem;
 }
 .card-actions { margin-block: .9rem 0; }
-.viz-wisp, .viz-gallery, .viz-photo { margin-block-start: 1.25rem; }
+.viz-wisp, .viz-gallery, .project-brand { margin-block-start: 1.25rem; }
+.viz-wisp { max-inline-size: 30rem; }
 .viz-wisp-tag { display: block; padding-block: .55rem 0; }
 .viz-wisp-media, .viz-gallery { display: grid; gap: .35rem; }
 .viz-wisp-media { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .viz-wisp-media img { inline-size: 100%; block-size: auto; background: white; }
-.viz-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.viz-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); max-inline-size: 25rem; }
 .viz-gallery img { inline-size: 100%; block-size: auto; }
-.viz-photo { inline-size: 100%; max-inline-size: 25rem; }
+.project-brand { inline-size: min(100%, 15rem); block-size: auto; object-fit: contain; }
 
 .param-grid {
     display: grid;
