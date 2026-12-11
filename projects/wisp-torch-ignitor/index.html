@@ -60,7 +60,7 @@
 
 
 
-<header class="nav is-stuck" data-nav>
+<header class="nav" data-nav>
     <div class="shell nav-inner">
         <a class="brand" href="/" aria-label="Cohen Bryant — Home">
             <span class="brand-mark" aria-hidden="true">
@@ -105,21 +105,21 @@
                 <span aria-current="page">WISP Torch Ignitor</span>
             </nav>
 
-            <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;" data-anim>
+            <div class="case-context">
                 <span class="badge-tag">Wisconsin Space Program (WISP)</span>
-                <span class="badge-tag is-blue">Propulsion &amp; Thermal Engineering</span>
-                <span class="badge-tag is-steel">Engineering Case Study</span>
+                <span class="badge-tag">Propulsion &amp; Thermal Engineering</span>
+                <span class="badge-tag">Engineering Case Study</span>
             </div>
 
-            <h1 class="case-hero-title" data-anim>
-                WISP Torch Ignitor —<br>Engineering Analysis &amp; Data Presentation
+            <h1 class="case-hero-title">
+                WISP Torch Ignitor —<br> Engineering Analysis &amp; Data Presentation
             </h1>
 
-            <p class="case-hero-lede" data-anim>
+            <p class="case-hero-lede">
                 A collaborative propulsion engineering project conducted with WISP (Wisconsin Space Program) at the University of Wisconsin–Madison. This study documents 1D transient heat-sink thermal analysis, injector orifice sizing for compressible and incompressible flows, chamber geometry optimization, and shifting-equilibrium gas dynamics for a gaseous oxygen / propane (GOX/C<sub>3</sub>H<sub>8</sub>) rocket torch igniter.
             </p>
 
-            <dl class="case-meta-bar" data-anim>
+            <dl class="case-meta-bar">
                 <div class="case-meta-cell">
                     <dt>Organization</dt>
                     <dd>Wisconsin Space Program (WISP)</dd>
@@ -168,13 +168,13 @@
     <!-- ═══ 01. PROJECT OVERVIEW ═════════════════════════════════════ -->
     <section id="overview" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 01</p>
                 <h2 class="case-section-title">Project Overview &amp; Context</h2>
                 <p class="case-section-sub">Reliable ignition for liquid and hybrid rocket systems through physics-grounded torch igniter engineering.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     In liquid propellant rocket engines, reliable main-chamber ignition is a safety-critical milestone. Hard starts caused by accumulated unignited propellant mixtures can produce catastrophic overpressures that destroy thrust chambers. A <strong>spark-ignited torch igniter</strong> acts as a miniature, self-contained rocket engine that generates a steady, high-enthalpy flame torch directed into the main combustion chamber to guarantee rapid, repeatable ignition.
                 </p>
@@ -183,9 +183,8 @@
                 </p>
             </div>
 
-            <div class="callout-box is-uw" data-anim>
+            <div class="callout-box is-uw">
                 <div class="callout-title">
-                    <span class="beacon" aria-hidden="true"></span>
                     Collaborative Context &amp; Team Structure
                 </div>
                 <div class="callout-body">
@@ -198,19 +197,19 @@
     <!-- ═══ 02. ENGINEERING OBJECTIVES ════════════════════════════════ -->
     <section id="objectives" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 02</p>
                 <h2 class="case-section-title">Engineering Objectives &amp; Design Constraints</h2>
                 <p class="case-section-sub">Defining operational boundaries, mass flow budgets, and thermal safety margins.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     The igniter design had to balance contradictory constraints: generating sufficient thermal output to ignite the main chamber plume while preventing heat-sink burnout, acoustic instabilities, and injector phase changes.
                 </p>
             </div>
 
-            <div class="tech-table-wrap" data-anim>
+            <div class="tech-table-wrap">
                 <table class="tech-table">
                     <caption>Key Engineering Objectives &amp; Operational Constraints</caption>
                     <thead>
@@ -267,17 +266,17 @@
     <!-- ═══ 03. METHODOLOGY ══════════════════════════════════════════ -->
     <section id="methodology" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 03</p>
                 <h2 class="case-section-title">Data Analysis &amp; Analytical Methodology</h2>
                 <p class="case-section-sub">First-principles thermal and fluid dynamics combined with NASA CEA chemical equilibrium solvers.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     Rather than relying on empirical guesswork, the engineering analysis was formulated around rigorous physical governing equations across four distinct analytical domains:
                 </p>
-                <ol style="margin-left:1.5rem; display:grid; gap:0.75rem; margin-bottom:1.5rem;">
+                <ol class="case-prose-list">
                     <li><strong>1D Radial Heat Conduction:</strong> Formulated using Fourier's Law in cylindrical coordinates to solve the transient heat conduction equation &part;T/&part;t = &alpha; &nabla;<sup>2</sup>T, capturing thermal wave penetration and post-burn soakback across candidate metals.</li>
                     <li><strong>Convective Boundary Modeling:</strong> Evaluated using the classic <em>Bartz Equation</em> to determine the local gas-side heat transfer coefficient h<sub>g</sub> near the throat, combined with Newton's Law of Cooling q&Prime; = h<sub>g</sub>(T<sub>aw</sub> - T<sub>w</sub>).</li>
                     <li><strong>Injector Orifice Sizing:</strong> Sized via compressible flow relations for gaseous oxygen and gaseous propane, and compared against incompressible square-root orifice relations (&Delta;P = &frac12; &rho; v<sup>2</sup>) for liquid single-point injection (SPI).</li>
@@ -285,7 +284,7 @@
                 </ol>
             </div>
 
-            <div class="param-grid" data-anim>
+            <div class="param-grid">
                 <div class="param-item">
                     <span class="param-label">Thermal Solver</span>
                     <span class="param-val">1D Radial Transient</span>
@@ -309,19 +308,19 @@
     <!-- ═══ 04. THERMAL ANALYSIS ═════════════════════════════════════ -->
     <section id="thermal" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 04</p>
                 <h2 class="case-section-title">Thermal Analysis &amp; Material Selection</h2>
                 <p class="case-section-sub">Bartz heat transfer modeling and transient heat-sink survivability comparison.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     The igniter throat experiences the most hostile thermal environment, where peak convective gas velocity and high recovery temperature drive heat flux into the inner wall. To evaluate safe test firing durations, the transient thermal response of three common engineering alloys was analyzed across a 6.0-second firing followed by post-burn soakback (OD = 38.1 mm, Throat ID = 5.89 mm).
                 </p>
             </div>
 
-            <div class="tech-table-wrap" data-anim>
+            <div class="tech-table-wrap">
                 <table class="tech-table">
                     <caption>Transient Heat-Sink Safe Firing Duration Summary (Throat ID = 5.89 mm, Body OD = 38.1 mm, Test Burn = 6.0 s)</caption>
                     <thead>
@@ -363,7 +362,7 @@
                 </table>
             </div>
 
-            <div class="figure-grid" data-anim>
+            <div class="figure-grid">
                 <article class="figure-card">
                     <div class="figure-media">
                         <img decoding="async" src="/assets/figures/wisp-p1-g1-throat-temp.png" alt="Graph showing Throat Wall Temperature and Post-Burn Soakback vs Time for C110 Copper, 304 Stainless, and 6061 Aluminum" loading="lazy" width="660" height="450">
@@ -404,7 +403,7 @@
                 </article>
             </div>
 
-            <div class="callout-box" data-anim>
+            <div class="callout-box">
                 <div class="callout-title">Engineering Takeaway: Dual-Material Heat-Sink Architecture</div>
                 <div class="callout-body">
                     <strong>Inner Core:</strong> High thermal conductivity C110 Copper acts as the heat-sink liner to draw heat rapidly away from the combustion gas boundary.<br>
@@ -417,19 +416,19 @@
     <!-- ═══ 05. INJECTOR SIZING ══════════════════════════════════════ -->
     <section id="injector" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 05</p>
                 <h2 class="case-section-title">Injector Sizing Analysis</h2>
                 <p class="case-section-sub">Compressible and incompressible orifice sizing, pressure drop optimization, and phase control.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     The injector manifold feeds propellants into the chamber at a nominal manifold pressure of 110.0 PSIA with a design pressure drop of &Delta;P = 20.0 PSID (22.2% P<sub>c</sub>) and discharge coefficient C<sub>d</sub> = 0.65. Sizing the orifice diameter correctly is vital to ensure steady mass flow, prevent combustion acoustic chugging, and avoid fuel orifice clogging.
                 </p>
             </div>
 
-            <div class="tech-table-wrap" data-anim>
+            <div class="tech-table-wrap">
                 <table class="tech-table">
                     <caption>Injector Orifice Sizing Summary (Manifold = 110.0 PSIA | &Delta;P = 20.0 PSID [22.2% Pc] | Cd = 0.65)</caption>
                     <thead>
@@ -475,7 +474,7 @@
                 </table>
             </div>
 
-            <div class="figure-grid" data-anim>
+            <div class="figure-grid">
                 <article class="figure-card">
                     <div class="figure-media">
                         <img decoding="async" src="/assets/figures/wisp-p1-g4-orifice-sizing.png" alt="Graph showing Injector Orifice Diameter vs Pressure Drop percentage of Pc" loading="lazy" width="660" height="450">
@@ -490,7 +489,7 @@
                 </article>
             </div>
 
-            <div class="callout-box is-audit" data-anim>
+            <div class="callout-box is-audit">
                 <div class="callout-title">Phase Management: Why Liquid Propane Was Rejected</div>
                 <div class="callout-body">
                     As shown in the sizing comparison, injecting propane in liquid form requires an extremely small total orifice area of only 0.53 mm<sup>2</sup> (a tiny 0.41 mm drill for a 4-hole pattern). In small-scale rocketry, sub-millimeter orifices are highly susceptible to particulate fouling, varnish clogging, and erratic flash-vaporization chamber pops. Operating propane in the <strong>gaseous phase</strong> enlarges the required orifice area nearly 7x (to 3.65 mm<sup>2</sup>), ensuring robust fluid flow, reliable spark ignition, and zero orifice clogging risk.
@@ -502,19 +501,19 @@
     <!-- ═══ 06. CHAMBER GEOMETRY ═════════════════════════════════════ -->
     <section id="geometry" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 06</p>
                 <h2 class="case-section-title">Chamber Geometry &amp; Flow Simulation</h2>
                 <p class="case-section-sub">Auditing geometric scaling formulas and optimizing characteristic length for flame stabilization.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     Chamber geometry governs the residence time available for propellants to atomize, mix, and ignite. During the analytical review of earlier design calculations, our audit identified critical dimensional errors in preliminary spreadsheets that would have severely undermined igniter operation.
                 </p>
             </div>
 
-            <div class="tech-table-wrap" data-anim>
+            <div class="tech-table-wrap">
                 <table class="tech-table">
                     <caption>Optimized Torch Igniter Geometry &amp; Spreadsheet Audit Findings</caption>
                     <thead>
@@ -573,7 +572,7 @@
                 </table>
             </div>
 
-            <div class="figure-grid" data-anim>
+            <div class="figure-grid">
                 <article class="figure-card">
                     <div class="figure-media">
                         <img decoding="async" src="/assets/figures/wisp-p2-g1-mach-geometry.png" alt="Graph showing Corrected Igniter Geometry and Mach Profile along axial distance" loading="lazy" width="660" height="450">
@@ -606,24 +605,24 @@
     <!-- ═══ 07. RESULTS & AERODYNAMICS ═══════════════════════════════ -->
     <section id="results" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 07</p>
                 <h2 class="case-section-title">Results &amp; Aerodynamic Interpretation</h2>
                 <p class="case-section-sub">Supersonic plume acceleration, convective heat flux peaks, and shifting chemical composition.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     Simulation via NASA CEARUN shifting equilibrium revealed key aerodynamic and chemical dynamics governing the torch igniter's plume output:
                 </p>
-                <ul style="margin-left:1.5rem; display:grid; gap:0.75rem; margin-bottom:1.5rem;">
+                <ul class="case-prose-list">
                     <li><strong>Plume Performance:</strong> Total igniter thrust reaches <strong>19.29 N</strong> with an exhaust velocity exceeding <strong>1850 m/s</strong> and a total thermal energy release of <strong>50.2 kW</strong>.</li>
                     <li><strong>Peak Convective Heat Flux:</strong> Local heat flux calculated via the Bartz formulation peaks at <strong>7.2 MW/m<sup>2</sup></strong> directly upstream of the throat (x &approx; -1.0 mm). This verified our thermal conduction findings that only high-conductivity C110 Copper could absorb this intensity without exceeding softening limits.</li>
                     <li><strong>Combustion Chemical Kinetics:</strong> Shifting chemical equilibrium calculations reveal that due to our fuel-rich mixture (&phi; = 2.42), the exhaust is dominated by carbon monoxide (~70.5% CO) and steam (~16.0% H<sub>2</sub>O), with subordinate fractions of CO<sub>2</sub> (~7.8%) and H<sub>2</sub> (~9.2%). This composition ensures high gas enthalpy while keeping combustion temperature manageable for heat-sink survivability.</li>
                 </ul>
             </div>
 
-            <div class="figure-grid" data-anim>
+            <div class="figure-grid">
                 <article class="figure-card">
                     <div class="figure-media">
                         <img decoding="async" src="/assets/figures/wisp-p2-g3-velocity-heatflux.png" alt="Graph showing Exhaust Velocity and Bartz Wall Heat Flux vs Axial Distance from Throat" loading="lazy" width="660" height="450">
@@ -656,19 +655,19 @@
     <!-- ═══ 08. MY CONTRIBUTIONS ═════════════════════════════════════ -->
     <section id="contributions" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 08</p>
                 <h2 class="case-section-title">My Contributions &amp; Research Scope</h2>
                 <p class="case-section-sub">Transparent delineation of personal analytical responsibilities within the WISP team.</p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     Engineering credibility rests on honesty. As an incoming undergraduate researcher collaborating with upperclassmen on WISP's propulsion projects, my role was focused on <strong>rigorous analytical verification, mathematical modeling, and technical data synthesis</strong>:
                 </p>
             </div>
 
-            <div class="tech-table-wrap" data-anim>
+            <div class="tech-table-wrap">
                 <table class="tech-table">
                     <caption>Scope of Work &amp; Verified Personal Contributions</caption>
                     <thead>
@@ -708,7 +707,7 @@
     <!-- ═══ 09. DATA PRESENTATION (PDF EMBED) ════════════════════════ -->
     <section id="presentation" class="case-section">
         <div class="shell">
-            <div class="case-section-head" data-anim>
+            <div class="case-section-head">
                 <p class="eyebrow">Section 09 / Primary Source Document</p>
                 <h2 class="case-section-title">Engineering Data Presentation</h2>
                 <p class="case-section-sub">
@@ -716,17 +715,17 @@
                 </p>
             </div>
 
-            <div class="case-prose" data-anim>
+            <div class="case-prose">
                 <p>
                     The complete, authentic two-page engineering presentation is embedded below. It compiles all governing equations, material heat-sink soakback charts, injector orifice diameter curves, and CEARUN flow simulation plots. You can browse both pages in high resolution, toggle into the browser's native PDF plugin, or download the source PDF for inspection.
                 </p>
             </div>
 
             <!-- EMBEDDED DOCUMENT VIEWER -->
-            <div class="doc-viewer" data-doc-viewer data-anim>
+            <div class="doc-viewer" data-doc-viewer>
                 <div class="doc-viewer-bar">
                     <div class="doc-viewer-info">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--blue-lift);"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
                         <div>
                             <span class="doc-viewer-title">WISP · Engineering data presentation</span>
                             <span class="doc-viewer-meta"> · 2 Pages · 16:9 Technical Deck · WISP / UW–Madison</span>
@@ -792,11 +791,11 @@
     </section>
 
     <!-- ═══ NEXT PROJECTS & ACTIONS ═══════════════════════════════════ -->
-    <section class="band" style="border-top:1px solid var(--hair);">
-        <div class="shell" style="text-align:center;">
-            <p class="eyebrow" data-anim>Explore More Engineering Work</p>
-            <h2 class="band-title" style="margin:0.5rem auto 1.5rem;" data-anim>Continue Reviewing Selected Projects</h2>
-            <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:1rem;" data-anim>
+    <section class="band continue-work">
+        <div class="shell">
+            <p class="eyebrow">Explore More Engineering Work</p>
+            <h2 class="band-title">Continue Reviewing Selected Projects</h2>
+            <div class="continue-actions">
                 <a class="btn btn-solid" href="/#work">
                     Return to All Projects
                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg>
@@ -813,7 +812,7 @@
 
 <footer class="footer">
     <div class="shell">
-        <div class="footer-head" data-anim>
+        <div class="footer-head">
             <p class="eyebrow">Connect</p>
             <h2 class="footer-title">Let's discuss engineering opportunities.</h2>
             <p class="footer-sub">Incoming Mechanical Engineering undergraduate at UW–Madison interested in propulsion, thermal systems, and aerospace research.</p>
@@ -823,7 +822,7 @@
             </a>
         </div>
 
-        <ul class="footer-links" data-anim>
+        <ul class="footer-links">
             <li>
                 <a href="https://www.linkedin.com/in/cohen-bryant-2511852a1/" target="_blank" rel="noopener">
                     <span class="link-key">Network</span>
